@@ -1,6 +1,6 @@
 /* --- BIBLIOTECA E SOBRE O PROJETO --- */
 .biblioteca-section, .sobre-section {
-    position: relative;
+  position: relative;
   bottom: 160px;
   padding: 2rem;
   max-width: 1200px;
@@ -9,7 +9,7 @@
 
 .section-title {
   text-align: center;
-  font-size: 1.8rem;
+  font-size: 2.5rem;
   margin-bottom: 1.5rem;
 }
 
@@ -55,20 +55,27 @@
 }
 
 .sobre-card h3 {
-  font-size: 1.2rem;
+  font-size: 2rem;
   letter-spacing: 1px;
+  color: #FEFAE0;
   margin-bottom: 0.5rem;
-  color: #E2E2E2;
 }
 
 .sobre-card h4 {
   font-size: 1.5rem;
   margin-bottom: 1.5rem;
+  color: #FEFAE0;
   font-weight: 500;
+}
+.conteudo-projeto {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  color: #FEFAE0;
 }
 
 .conteudo-texto p {
-  font-size: 1.05rem;
+  font-size: 1.1rem;
   line-height: 1.6;
   margin-bottom: 2rem;
 }
@@ -97,11 +104,52 @@
   .biblioteca-card, .sobre-card {
     flex-direction: column;
   }
-  
+
+  .biblioteca-section, .sobre-section {
+  position: relative;
+  bottom: 160px;
+  padding: 2rem;
+  max-width: 1200px;
+   margin: 0 auto;
+} 
+
+  .section-title {
+  text-align: center;
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+  .biblioteca-card h3 {
+  font-size: 1.10rem;
+  margin-bottom: 1rem;
+}
+
+.sobre-card h3 {
+  font-size: 1.2rem;
+  letter-spacing: 1px;
+  color: #FEFAE0;
+  margin-bottom: 0.5rem;
+}
+
+.sobre-card h4 {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+  color: #FEFAE0;
+  font-weight: 500;
+}
   .conteudo-texto {
     padding: 2rem 1.5rem;
   }
-  
+  .conteudo-texto p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+.btn-verde{
+  padding: 0.6rem 1.2rem;
+  font-size: 0.85rem;
+}
 
   .img-container img {
   width: 100%;

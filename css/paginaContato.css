@@ -1,5 +1,12 @@
 /* CONTATO (FORMULÁRIO) */
-.contato-container {
+.paginacontato-inicio-container {
+ position: relative;
+  bottom: 160px;
+  max-width: 1000px;
+  padding: 0 20px;
+}
+
+.paginacontato-container {
     max-width: 1000px;
     line-height: 1.5;
     margin: 60px auto;
@@ -53,4 +60,11 @@
   .contato-form {
     padding: 25px 20px;
   }
+  .paginacontato-container {
+    max-width: 1000px;
+    line-height: 1.5;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
 }

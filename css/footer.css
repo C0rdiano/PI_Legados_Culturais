@@ -3,7 +3,6 @@
   max-width: 1000px;
   margin: 0 auto 0;
   padding: 40px 20px 20px;
-  border-top: 1px solid var(--line-color);
 }
 
 .footer-content {
@@ -21,7 +20,7 @@
 
 .footer-logo {
   max-width: 200px;
-  margin-bottom: 15px;
+ 
 }
 
 .footer-nav-col, .footer-contact-col {
@@ -30,13 +29,14 @@
 }
 
 .footer-nav-col h4, .footer-contact-col h4 {
+  font-size: 1.05rem;
   margin-bottom: 15px;
   color: var(--card-dark-bg);
 }
 
 .footer-nav-col ul li, .footer-contact-col ul li {
   margin-bottom: 8px;
-  font-size: 0.9rem;
+  font-size: 1.05rem;
 }
 
 .footer-social {
@@ -60,6 +60,19 @@
   padding-top: 20px;
 }
 
+.footer-icone {
+  position: relative;
+  width: 20px;
+  height: 20px;
+  top: 5px;
+}
+
+.footer-nav-col ul li a:hover {
+    border-bottom: 1px solid #283618;
+    border-radius: 2px;
+}
+
+
 @media (max-width: 768px) {
   .footer-content {
     flex-direction: column;
@@ -70,4 +83,15 @@
     text-align: center;
     gap: 10px;
   }
+
+.footer-nav-col ul li, .footer-contact-col ul li {
+  margin-bottom: 8px;
+  font-size: 1rem;
+}
+
+.site-footer {
+  max-width: 1000px;
+  margin: -80px auto 0;
+  padding: 40px 20px 20px;
+}
 }

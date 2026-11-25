@@ -29,19 +29,41 @@
 .banner-box p {
   max-width: 600px;
   line-height: 1.5;
+  font-size: 1.15rem;
   margin: 0 auto 30px;
 }
 
 .Inicial-footer {
   max-width: 1000px;
-  margin: -160px auto 0;
+  margin: -180px auto 0;
   padding: 40px 20px 20px;
-  border-top: 1px solid var(--line-color);
 }
+
 .footer-icon{
     position: relative;
     height: 25px;
     width: 25px;
     top: 6px;
 
+}
+
+@media (max-width: 768px) {
+
+  .banner-box h2 {
+    font-size: 1.5rem;
+  }
+
+  .banner-box h3 {
+    font-size: 1rem;
+  }
+
+  .banner-box p {
+    font-size: 1rem;
+  }
+
+  .Inicial-footer {
+  max-width: 1000px;
+  margin: -250px auto 0;
+  padding: 40px 20px 20px;
+}
 }

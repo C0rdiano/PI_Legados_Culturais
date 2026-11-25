@@ -1,4 +1,3 @@
-
 /* VARIÁVEIS E RESET  */
 a {
   text-decoration: none;
@@ -58,13 +57,13 @@ ul {
 /* NOSSA ATUAÇÃO  */
 .atuacao-container {
     position: relative;
-  bottom: 160px;
-  max-width: 1000px;
-  margin: 80px auto;
-  padding: 0 20px;
-  display: flex;
-  justify-content: space-between;
-  gap: 40px;
+    bottom: 170px;
+    max-width: 1000px;
+    margin: 40px auto;
+    /* padding: 0 20px; */
+    display: flex;
+    justify-content: space-between;
+    gap: 90px;
 }
 
 .atuacao-col-esq {
@@ -76,14 +75,14 @@ ul {
 }
 
 .atuacao-col-esq h2 {
-  font-size: 1.8rem;
+  font-size: 2.25rem;
   color: var(--card-dark-bg);
   margin-bottom: 15px;
   text-transform: uppercase;
 }
 
 .atuacao-col-esq p {
-  font-size: 1.1rem;
+  font-size: 1.25rem;
   color: var(--text-dark);
 }
 
@@ -103,6 +102,7 @@ ul {
 }
 
 .atuacao-header-item {
+   font-size: 1.20rem;
   display: flex;
   align-items: center;
   gap: 10px;
@@ -114,23 +114,29 @@ ul {
   background-color: var(--card-dark-bg);
   color: var(--text-light);
   border-radius: 50%;
-  width: 30px;
-  height: 30px;
+  width: 35px;
+  height: 35px;
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
+.icone-img {
+  width: 25px;
+  height: 25px;
+}
+
 .atuacao-desc {
   margin-left: 40px;
   margin-bottom: 15px;
+  font-size: 1.15rem;
 }
 
 .link-solucao {
   margin-left: 40px;
   font-weight: bold;
   color: var(--card-dark-bg);
-  font-size: 0.95rem;
+  font-size: 1rem;
   padding-bottom: 2px;
 }
 
@@ -150,6 +156,37 @@ ul {
     text-align: center;
   }
   
+  .atuacao-col-esq h2 {
+  font-size: 1.5rem;
+  color: var(--card-dark-bg);
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+.atuacao-col-esq p {
+  font-size: 1rem;
+  color: var(--text-dark);
+}
+
+
+.atuacao-header-item {
+   font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.atuacao-desc {
+  margin-left: 40px;
+  margin-bottom: 15px;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.atuacao-container{
+  padding: 0 20px;
+}
   .banner-box {
     padding: 40px 20px;
   }
