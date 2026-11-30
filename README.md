@@ -15,7 +15,6 @@ O projeto apresenta informações sobre pesquisa, consultoria e projetos cultura
 
 - `index.html`: página inicial, com apresentação do projeto, carrossel, biblioteca, sobre, áreas de atuação e contato.
 - `solucoes.html`: página com os serviços de pesquisa, consultoria e projetos culturais.
-- `contato.html`: página com formulário para contato.
 
 ## Funcionalidades
 
@@ -33,7 +32,6 @@ O projeto apresenta informações sobre pesquisa, consultoria e projetos cultura
 PI_Legados_Culturais/
 ├── index.html
 ├── solucoes.html
-├── contato.html
 ├── css/
 │   ├── style.css
 │   ├── base.css
@@ -43,7 +41,6 @@ PI_Legados_Culturais/
 │   ├── bibliotecaSobre.css
 │   ├── atuacao.css
 │   ├── contato.css
-│   ├── paginaContato.css
 │   ├── paginaSolucoes.css
 │   ├── footer.css
 │   └── variaveis.css
@@ -68,7 +65,6 @@ O arquivo `css/style.css` reúne os estilos do projeto por meio de imports.
 - `bibliotecaSobre.css`: seções da biblioteca e sobre o projeto.
 - `atuacao.css`: área de atuação e botões.
 - `contato.css`: banner e chamadas para contato.
-- `paginaContato.css`: formulário da página de contato.
 - `paginaSolucoes.css`: cards da página de soluções.
 - `footer.css`: rodapé.
 - `variaveis.css`: paleta de cores e variáveis reutilizadas no projeto.
@@ -87,4 +83,3 @@ Ele permite:
 ## Observações
 
 - A biblioteca, o login e o cadastro apontam para uma aplicação externa.
-- O formulário da página de contato possui validação HTML, mas ainda não está conectado a um sistema de envio.

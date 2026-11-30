@@ -1,23 +1,29 @@
 :root {
-  --bg-principal: #FDFBF0; /* Fundo geral amarelo bem claro */
-  --verde-escuro: #4A5B3E; /* Cor dos cards e botões */
-  --verde-card: #5B6D4A; 
-  --amarelo-card: #F1EBC3; /* Fundo do card da biblioteca */
-  --laranja-icone: #D3975A;
-  --texto-escuro: #2C3524;
-  --texto-claro: #FFFFFF;
-}
-
-:root {
-  --bg-color: #FAF6E9;
-  --card-light-bg: #F4EFC6;
-  --card-dark-bg: #576A3D;
-  --btn-green: #6C7F4D;
-  --btn-dark: #3B4A28;
-  --btn-orange: #DA9F56;
-  --form-bg: #40502A;
-  --text-dark: #283618;
-  --text-light: #FEFAE0;
-  --line-color: #D1CDBC;
-  --font-main: 'Arial', sans-serif;
+  --bg-header: #FDF9D3; /* Cabeçalho */
+  --bg-hero: #FBF6D3; /* Seção principal */
+  --amarelo-card: #F1EBC3; /* Card da biblioteca */
+  --card-light-bg: #F4EFC6; /* Cards claros de soluções */
+  --card-dark-bg: #576A3D; /* Cards escuros e banners */
+  --verde-escuro: #4A5B3E; /* Seção Sobre e botão da biblioteca */
+  --verde-card: #5B6D4A; /* Cards do portal */
+  --green-control: #606C38; /* Botões, menu móvel e controles do carrossel */
+  --btn-dark: #3B4A28; /* Botões e placeholders escuros */
+  --btn-dark-hover: #2b361d; /* Hover dos botões escuros */
+  --btn-library-hover: #38462f; /* Hover do botão da biblioteca */
+  --green-control-hover: #4c572c; /* Hover dos controles do carrossel */
+  --btn-orange: #DA9F56; /* Botões laranja de soluções */
+  --btn-orange-primary: #DDA15E; /* Botões Entrar e explorar biblioteca */
+  --btn-orange-primary-hover: #d39854; /* Hover do botão do hero */
+  --laranja-icone: #D3975A; /* Ícones, foco e sublinhados de destaque */
+  --text-dark: #283618; /* Texto principal, navegação e links */
+  --texto-escuro: #2C3524; /* Títulos dos cards do portal */
+  --text-light: #FEFAE0; /* Fundo geral/menu e texto sobre fundos escuros */
+  --texto-claro: #FFFFFF; /* Texto dos cards do portal */
+  --text-on-orange: #000000; /* Texto dos botões laranja */
+  --footer-muted: #7A7A7A; /* Texto secundário do rodapé */
+  --line-color: #D1CDBC; /* Linhas divisórias */
+  --shadow-card: rgba(0, 0, 0, 0.05); /* Sombra dos cards Biblioteca e Sobre */
+  --shadow-soft: rgba(0, 0, 0, 0.1); /* Sombra dos cards do portal e menu móvel */
+  --shadow-header: rgba(0, 0, 0, 0.2); /* Sombra do cabeçalho */
+  --shadow-hero: rgba(0, 0, 0, 0.25); /* Sombra do card principal */
 }

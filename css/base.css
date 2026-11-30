@@ -6,7 +6,7 @@
 }
 
 body {
-    background-color: #FEFAE0;
-    color: #283618;
+    background-color: var(--text-light);
+    color: var(--text-dark);
     font-family: 'Inter', sans-serif;
 }

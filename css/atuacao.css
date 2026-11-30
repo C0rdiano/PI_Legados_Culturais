@@ -46,7 +46,7 @@ ul {
 }
 
 .btn-escuro:hover {
-  background-color: #2b361d;
+  background-color: var(--btn-dark-hover);
 }
 
 .btn-orange {
@@ -141,7 +141,7 @@ ul {
 }
 
 .link-solucao:hover {
-  border-bottom: 2px solid #D3975A;
+  border-bottom: 2px solid var(--laranja-icone);
 }
 
 @media (max-width: 768px) {

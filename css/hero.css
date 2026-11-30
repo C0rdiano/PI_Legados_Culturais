@@ -1,5 +1,5 @@
 .hero {
-    background-color: #FBF6D3;
+    background-color: var(--bg-hero);
     padding: 2rem 0;
     position: relative;
     bottom: 140px;
@@ -58,12 +58,12 @@
 
 
 .hero-card{
-    background-color: #606C38;
+    background-color: var(--green-control);
     display: flex;
     padding: 20px;
     border-radius: 10px;
     text-align: center;
-    color: #FEFAE0;
+    color: var(--text-light);
     font-weight: 600;
     height: 250px;
     width: 100%;
@@ -71,22 +71,22 @@
     align-content: center;
     justify-content: center;
     flex-wrap: wrap;
-    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.25);
+    box-shadow: 4px 4px 10px var(--shadow-hero);
 
 }
 
 .botao-biblioteca {
     display: inline-block;
     padding: 10px 20px;
-    background-color: #DDA15E;
-    color: black;
+    background-color: var(--btn-orange-primary);
+    color: var(--text-on-orange);
     text-decoration: none;
     border-radius: 25px;
     font-weight: 600;
 }
 
 .botao-biblioteca:hover {
-   background-color: #d39854;
+   background-color: var(--btn-orange-primary-hover);
    transition: background-color 0.3s ease;
 }
 
@@ -105,13 +105,13 @@
     border: 0;
     border-radius: 20px;
     padding: 0.5rem 0.75rem;
-    background-color: #606C38;
-    color: #FEFAE0;
+    background-color: var(--green-control);
+    color: var(--text-light);
     cursor: pointer;
 }
 
 .hero-control:hover {
-    background-color: #4c572c;
+    background-color: var(--green-control-hover);
 }
 
 .hero-indicators {
@@ -124,23 +124,23 @@
     width: 0.7rem;
     height: 0.7rem;
     padding: 0;
-    border: 1px solid #606C38;
+    border: 1px solid var(--green-control);
     border-radius: 50%;
-    background-color: #FEFAE0;
+    background-color: var(--text-light);
     cursor: pointer;
 }
 
 .hero-indicator.is-active {
-    background-color: #606C38;
+    background-color: var(--green-control);
 }
 
 .hero-control:focus-visible {
-    outline: 3px solid #DDA15E;
+    outline: 3px solid var(--laranja-icone);
     outline-offset: 3px;
 }
 
 .hero-indicator:focus-visible {
-    outline: 3px solid #DDA15E;
+    outline: 3px solid var(--laranja-icone);
     outline-offset: 3px;
 }
 
