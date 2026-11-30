@@ -2,7 +2,7 @@
 
 Website institucional desenvolvido como Projeto Integrador na FATEC para divulgação de serviços e iniciativas relacionadas ao patrimônio cultural.
 
-O projeto apresenta informações sobre pesquisa, consultoria e projetos culturais, além de um canal de contato e links para uma biblioteca externa.
+O projeto apresenta informações sobre pesquisa, consultoria e projetos culturais, além de links para uma biblioteca externa.
 
 ## Tecnologias utilizadas
 
@@ -22,7 +22,6 @@ O projeto apresenta informações sobre pesquisa, consultoria e projetos cultura
 - Carrossel automático e manual na página inicial.
 - Seções com informações sobre o projeto e áreas de atuação.
 - Apresentação dos serviços oferecidos.
-- Formulário de contato com campos obrigatórios.
 - Integração visual com o VLibras.
 - Layout adaptado para computadores e dispositivos móveis.
 
